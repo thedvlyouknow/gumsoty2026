@@ -89,7 +89,7 @@ async function render() {
 
   $('rounds').innerHTML = manifest.rounds
     .filter((r) => r.pools.length)
-    .map((r) => `${link(r, r.pools[0], r === at.round, r.active ? ' class="active"' : '')}${r.active ? '☆ ' : ''}${esc(r.name)}</a>`).join('');
+    .map((r) => `${link(r, r.pools[0], r === at.round)}${r.active ? '☆ ' : ''}${esc(r.name)}</a>`).join('');
   $('vote').innerHTML = at.round?.vote
     ? `<a href="${esc(at.round.vote)}" target="_blank" rel="noopener">Vote: ${esc(at.round.name)}</a>` : '';
 
