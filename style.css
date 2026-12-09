@@ -26,7 +26,12 @@ nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
 /* Pools missing songs get a small amber dot, so only the current pool stands out. */
 #pools a.gap::after { content: '•'; color: var(--warn); margin-left: 2px; }
 #pools a[aria-current]::after { color: #000; }
-.vote { display: inline-block; padding: 6px 16px; border-radius: 99px; background: var(--accent); color: #000; font-weight: 600; }
+.vote { display: inline-block; padding: 6px 16px; border: 1px solid var(--accent); border-radius: 99px; background: var(--accent); color: #000; font-weight: 600; }
+#pool button:not(.vote) { border-color: var(--accent); color: var(--accent); }
+input { padding: 5px 12px; border: 1px solid var(--line); border-radius: 99px; background: none; color: inherit; font: inherit; }
+/* Ranking list: the handle is the drag target, so the rest of the row still scrolls on touch screens. */
+.handle { display: inline-block; padding: 0 8px; color: var(--accent); cursor: grab; touch-action: none; user-select: none; }
+#rank li.dragging { opacity: .5; }
 
 h1 { font-size: 1.3rem; margin: 24px 0 4px; }
 iframe { display: block; width: 100%; border: 0; border-radius: 8px; margin-top: 8px; }

@@ -26,7 +26,7 @@ const rounds = readdirSync('rounds', { withFileTypes: true })
           const at = data[`${s}_updated_at`];
           if (at && new Date(at) > new Date(updated || 0)) updated = at;
         }
-        return { pool: numberIn(file), file: `${dir}/${file}`, gaps };
+        return { pool: numberIn(file), file: `${dir}/${file}`, gaps, vote: data.vote_url || '' };
       })
       .sort((a, b) => a.pool - b.pool);
     const title = `Round ${numberIn(slug)}`;

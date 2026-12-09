@@ -45,12 +45,17 @@ function player(alt) {
   return '';
 }
 
-function trackRow(track, pool, svc) {
-  const missingOn = (s) => pool[`${s}_missing`]?.find((m) => m.row === track.row);
-  const miss = missingOn(svc);
-  const guess = miss || missingOn(svc === 'tidal' ? 'spotify' : 'tidal');
+// A song with no title in the data borrows the closest match a service found.
+function titleOf(track, pool) {
+  const guess = Object.keys(LABEL).map((s) => pool[`${s}_missing`]?.find((m) => m.row === track.row)?.closest_match)
+    .find(Boolean) || '';
   // closest_match reads "Song - Artist"; the artist is shown next to it anyway.
-  const title = track.Song || (guess?.closest_match || '').replace(` - ${track.Artist}`, '') || 'Untitled';
+  return track.Song || guess.replace(` - ${track.Artist}`, '') || 'Untitled';
+}
+
+function trackRow(track, pool, svc) {
+  const miss = pool[`${svc}_missing`]?.find((m) => m.row === track.row);
+  const title = titleOf(track, pool);
   const meta = [track['Song Language'], track['Main Artist Country']].filter(Boolean).join(' · ');
   const alt = pool[`${svc}_replacement`]?.[`row ${track.row}`] || {};
 
@@ -62,6 +67,69 @@ function trackRow(track, pool, svc) {
     + '</li>';
 }
 
+/* --- voting simulator ---
+   A ranking is a pool's track rows from favourite to least favourite, saved in
+   this browser. One Google Form covers several pools; forms.mjs saved its
+   question IDs in each pool file, so the form can open already filled in. */
+
+const store = {
+  get(key) { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } },
+  set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* private mode */ } },
+};
+const rankKey = (round, entry) => `gumsoty.rank.${round.slug}.${entry.pool}`;
+const formPools = (round, entry) => round.pools.filter((p) => p.vote && p.vote === entry.vote);
+let ranking = false; // true while the current pool's list is being dragged into order
+
+// The saved order, if it still matches the pool's songs; else null.
+function savedOrder(round, entry, pool) {
+  const order = store.get(rankKey(round, entry));
+  const rows = pool ? pool.tracks.map((t) => t.row) : null;
+  if (!Array.isArray(order)) return null;
+  return !rows || (order.length === rows.length && rows.every((r) => order.includes(r))) ? order : null;
+}
+
+function ballot(round, entry, pool) {
+  if (!pool.vote_entries) {
+    return /^https:\/\//.test(pool.vote_url)
+      ? `<p><a class="vote" href="${esc(pool.vote_url)}" target="_blank" rel="noopener">Vote on Pool ${entry.pool}</a></p>` : '';
+  }
+  const mine = savedOrder(round, entry, pool);
+  const group = formPools(round, entry);
+  const done = group.filter((p) => savedOrder(round, p));
+  return `<p><button data-act="rank">${mine ? 'Change my ranking' : 'Rank this pool'}</button>
+      ${mine ? '<span class="dim">Ranked ✓</span>' : ''}</p>
+    <p class="dim">The voting form for this pool covers pools
+      ${group.map((p) => `<a href="${href(round, p)}">${p.pool}${savedOrder(round, p) ? ' ✓' : ''}</a>`).join(', ')}.</p>
+    <p><input id="username" placeholder="Gumheads username" value="${esc(store.get('gumsoty.username') || '')}">
+      <button class="vote" data-act="form">Open voting form · ${done.length} of ${group.length} ranked</button></p>`;
+}
+
+function rankList(pool, order) {
+  const byRow = new Map(pool.tracks.map((t) => [t.row, t]));
+  return '<p class="dim">Drag each song by its ☰ into order, favourite at the top.</p><ol id="rank">'
+    + order.map((row) => {
+      const t = byRow.get(row);
+      return `<li data-row="${row}"><span class="handle">☰</span> <b>${esc(titleOf(t, pool))}</b> ${esc(t.Artist)}</li>`;
+    }).join('')
+    + '</ol><p><button class="vote" data-act="save">Save ranking</button> <button data-act="cancel">Cancel</button></p>';
+}
+
+// Builds the pre-filled form link from every ranked pool on the form, then opens it.
+async function openForm(round, entry) {
+  const win = window.open('', '_blank'); // opened now, inside the click, so pop-up blockers allow it
+  const url = new URL(entry.vote);
+  url.search = 'usp=pp_url';
+  const name = store.get('gumsoty.username');
+  for (const p of formPools(round, entry)) {
+    const order = savedOrder(round, p);
+    if (!order) continue;
+    const data = await getJSON(p.file);
+    if (name && data.vote_username_entry) url.searchParams.set(`entry.${data.vote_username_entry}`, name);
+    data.tracks.forEach((t, i) => url.searchParams.set(`entry.${data.vote_entries[i]}`, order.indexOf(t.row) + 1));
+  }
+  if (win) { win.opener = null; win.location = url.href; } else location.href = url.href;
+}
+
 function renderPool(round, entry, pool) {
   const svc = service();
   const name = LABEL[svc];
@@ -69,13 +137,15 @@ function renderPool(round, entry, pool) {
   const id = encodeURIComponent(pool[`${svc}_playlist_id`]);
   const embed = svc === 'spotify' ? `https://open.spotify.com/embed/playlist/${id}` : `https://embed.tidal.com/playlists/${id}`;
   const tracks = pool.tracks || [];
-  const vote = /^https:\/\//.test(pool.vote_url) ? pool.vote_url : '';
   const missing = pool[`${svc}_missing`]?.length || 0;
+  const rankingNow = ranking && pool.vote_entries;
   const i = round.pools.indexOf(entry);
   const [prev, next] = [round.pools[i - 1], round.pools[i + 1]];
 
   $('pool').innerHTML = `<h1>${esc(round.title)} · Pool ${entry.pool}</h1>`
-    + (vote ? `<p><a class="vote" href="${esc(vote)}" target="_blank" rel="noopener">Vote on Pool ${entry.pool}</a></p>` : '')
+    + ballot(round, entry, pool)
+    // While ranking, the list sits right under the buttons; the player stays below it for listening.
+    + (rankingNow ? rankList(pool, savedOrder(round, entry, pool) || tracks.map((t) => t.row)) : '')
     + (round.note ? `<p class="dim">${esc(round.note)}</p>` : '')
     + (url
       ? `<p${missing ? ' class="missing"' : ''}>${tracks.length - missing} of ${tracks.length} songs on ${name} ·
@@ -83,7 +153,7 @@ function renderPool(round, entry, pool) {
         <iframe class="playlist" src="${esc(embed)}" title="${name} playlist" loading="lazy"
           allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>`
       : `<p class="dim">No ${name} playlist for this pool yet.</p>`)
-    + `<ol>${tracks.map((t) => trackRow(t, pool, svc)).join('')}</ol>`
+    + (rankingNow ? '' : `<ol>${tracks.map((t) => trackRow(t, pool, svc)).join('')}</ol>`)
     + `<p class="pager">${prev ? `<a href="${href(round, prev)}">&larr; Pool ${prev.pool}</a>` : '<span></span>'}`
     + `${next ? `<a href="${href(round, next)}">Pool ${next.pool} &rarr;</a>` : ''}</p>`;
 }
@@ -118,7 +188,43 @@ async function render() {
 }
 
 $('service').addEventListener('click', (e) => e.target.dataset.service && setService(e.target.dataset.service));
-window.addEventListener('hashchange', () => manifest && render());
+window.addEventListener('hashchange', () => { ranking = false; if (manifest) render(); });
+
+$('pool').addEventListener('click', (e) => {
+  const act = e.target.closest('[data-act]')?.dataset.act;
+  if (!act) return;
+  const { round, pool: entry } = current();
+  if (act === 'form') return openForm(round, entry);
+  if (act === 'save') store.set(rankKey(round, entry), [...document.querySelectorAll('#rank li')].map((li) => Number(li.dataset.row)));
+  ranking = act === 'rank';
+  render();
+});
+
+$('pool').addEventListener('input', (e) => {
+  if (e.target.id === 'username') store.set('gumsoty.username', e.target.value.trim());
+});
+
+// Dragging by the ☰ handle; pointer events cover mouse and touch alike.
+$('pool').addEventListener('pointerdown', (e) => {
+  const li = e.target.closest('.handle')?.closest('li');
+  if (!li) return;
+  e.preventDefault();
+  li.classList.add('dragging');
+  // Listen on the document: moving the row in the list would end a pointer capture on it.
+  const move = (ev) => {
+    const over = document.elementFromPoint(ev.clientX, ev.clientY)?.closest('#rank li');
+    if (!over || over === li) return;
+    const { top, height } = over.getBoundingClientRect();
+    if (ev.clientY < top + height / 2) over.before(li); else over.after(li);
+  };
+  const end = () => {
+    li.classList.remove('dragging');
+    for (const [type, fn] of [['pointermove', move], ['pointerup', end], ['pointercancel', end]]) document.removeEventListener(type, fn);
+  };
+  document.addEventListener('pointermove', move);
+  document.addEventListener('pointerup', end);
+  document.addEventListener('pointercancel', end);
+});
 
 let saved = null;
 try { saved = localStorage.getItem('gumsoty.service'); } catch { /* private mode */ }
