@@ -35,7 +35,11 @@ function player(alt) {
   if (bc) return `<iframe class="bandcamp" src="${esc(bc[1])}" title="Bandcamp player" loading="lazy"></iframe>`;
   const yt = /(?:youtube\.com\/watch\?.*\bv=|youtu\.be\/)([\w-]{11})/.exec(alt.link || '');
   if (yt) {
-    return `<iframe class="youtube" src="https://www.youtube.com/embed/${yt[1]}" title="YouTube player" loading="lazy"
+    // Carry a start time over from the link: t=2037s, t=2037 or t=33m57s becomes ?start=2037.
+    const t = /[?&#](?:t|start)=([\dhms]+)/.exec(alt.link)?.[1] || '';
+    const [, h = 0, m = 0, sec = 0] = /^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/.exec(t) || [];
+    const start = h * 3600 + m * 60 + Number(sec);
+    return `<iframe class="youtube" src="https://www.youtube.com/embed/${yt[1]}${start ? `?start=${start}` : ''}" title="YouTube player" loading="lazy"
       allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
   }
   return '';
