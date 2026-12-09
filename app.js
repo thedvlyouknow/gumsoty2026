@@ -96,8 +96,7 @@ function ballot(round, entry, pool) {
   const mine = savedOrder(round, entry, pool);
   const group = formPools(round, entry);
   const done = group.filter((p) => savedOrder(round, p));
-  return `<p><button data-act="rank">${mine ? 'Change my ranking' : 'Rank this pool'}</button>
-      ${mine ? '<span class="dim">Ranked ✓</span>' : ''}</p>
+  return `<p><button data-act="rank">${mine ? 'Change my ranking' : 'Rank this pool'}</button></p>
     <p class="dim">The voting form for this pool covers pools
       ${group.map((p) => `<a href="${href(round, p)}">${p.pool}${savedOrder(round, p) ? '✓' : ''}</a>`).join(', ')}.</p>
     <p><button class="vote" data-act="form">Open voting form · ${done.length} of ${group.length} ranked</button></p>`;
@@ -139,7 +138,8 @@ function renderPool(round, entry, pool) {
   const i = round.pools.indexOf(entry);
   const [prev, next] = [round.pools[i - 1], round.pools[i + 1]];
 
-  $('pool').innerHTML = `<h1>${esc(round.title)} · Pool ${entry.pool}</h1>`
+  const ranked = pool.vote_entries && savedOrder(round, entry, pool);
+  $('pool').innerHTML = `<h1>${esc(round.title)} · Pool ${entry.pool}${ranked ? ' <span class="done" title="Ranked">✓</span>' : ''}</h1>`
     + ballot(round, entry, pool)
     // While ranking, the list sits right under the buttons; the player stays below it for listening.
     + (rankingNow ? rankList(pool, savedOrder(round, entry, pool) || tracks.map((t) => t.row)) : '')
