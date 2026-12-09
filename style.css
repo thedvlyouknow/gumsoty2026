@@ -1,0 +1,35 @@
+:root { --accent: #00c8ff; --dim: #8b95a3; --line: #262b33; --warn: #f0a63c; color-scheme: dark; }
+[data-service="spotify"] { --accent: #1ed760; }
+
+body {
+  max-width: 760px; margin: 0 auto; padding: 0 16px 32px;
+  background: #0b0d10; color: #e8ebf1; font: 15px/1.5 system-ui, sans-serif;
+}
+a { color: var(--accent); text-decoration: none; }
+.dim { color: var(--dim); }
+.missing { color: var(--warn); }
+
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding: 16px 0; }
+.brand { color: inherit; font-size: 1.3rem; font-weight: 700; }
+
+/* Service toggle, round tabs and pool chips share one pill style. */
+button, nav a {
+  padding: 4px 12px; border: 1px solid var(--line); border-radius: 99px;
+  background: none; color: var(--dim); font: inherit; cursor: pointer;
+}
+button[aria-pressed="true"], nav a[aria-current] { background: var(--accent); border-color: var(--accent); color: #000; }
+nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+#pools a { min-width: 2.4em; padding: 4px 0; text-align: center; }
+#pools a.gap { border-color: var(--warn); }
+
+h1 { font-size: 1.3rem; margin: 24px 0 4px; }
+iframe { display: block; width: 100%; border: 0; border-radius: 8px; margin-top: 8px; }
+/* Spotify's playlist player needs at least 352px; Tidal fits what it gets. */
+.playlist { height: 380px; }
+.bandcamp { height: 120px; }
+.youtube { max-width: 460px; aspect-ratio: 16 / 9; }
+
+ol { padding-left: 2em; }
+li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+li.gap::marker { color: var(--warn); }
+.pager { display: flex; justify-content: space-between; }

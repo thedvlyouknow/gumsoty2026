@@ -1,0 +1,167 @@
+{
+  "pool": 12,
+  "title": "SOTY 2026 Round 1 Pool 12",
+  "source_csv": "round-1.csv",
+  "tidal_playlist_url": null,
+  "tidal_playlist_id": null,
+  "tidal_tracks_total": 10,
+  "tidal_tracks_found": 8,
+  "tidal_missing": [
+    {
+      "row": 113,
+      "artist": "Maria BC",
+      "song": "",
+      "closest_match": "Tire iron - Maria BC"
+    },
+    {
+      "row": 119,
+      "artist": "Sylvan Esso",
+      "song": "",
+      "closest_match": "Coffee - Sylvan Esso"
+    }
+  ],
+  "tidal_replacement": {
+    "row 113": {
+      "artist": "Maria BC",
+      "song": "",
+      "link": null
+    },
+    "row 119": {
+      "artist": "Sylvan Esso",
+      "song": "",
+      "link": null
+    }
+  },
+  "tidal_last_run": "dry run",
+  "tidal_updated_at": "2026-12-08T21:15:48-06:00",
+  "spotify_playlist_url": null,
+  "spotify_playlist_id": null,
+  "spotify_tracks_total": 10,
+  "spotify_tracks_found": null,
+  "spotify_missing": [],
+  "spotify_replacement": {},
+  "spotify_last_run": null,
+  "spotify_updated_at": null,
+  "tracks": [
+    {
+      "row": 111,
+      "Pool Number": "12",
+      "Original Order": "63",
+      "Artist": "Lewis OfMan",
+      "Song": "Electronicity",
+      "Artist_Song_Together": "Lewis OfMan - \"Electronicity\"",
+      "Rand Number": "0.3996439561",
+      "Main Artist Country": "France 🇫🇷",
+      "Featured Artist Country": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 112,
+      "Pool Number": "12",
+      "Original Order": "66",
+      "Artist": "ELIO",
+      "Song": "PRIMADONNA",
+      "Artist_Song_Together": "ELIO - \"PRIMADONNA\"",
+      "Rand Number": "0.4006953153",
+      "Main Artist Country": "UK 🇬🇧 / Canada 🇨🇦",
+      "Featured Artist Country": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 113,
+      "Pool Number": "12",
+      "Original Order": "131",
+      "Artist": "Maria BC",
+      "Song": "",
+      "Artist_Song_Together": "Maria BC -",
+      "Rand Number": "0.4017971734",
+      "Main Artist Country": "USA 🇺🇸",
+      "Featured Artist Country": "",
+      "Song Language": ""
+    },
+    {
+      "row": 114,
+      "Pool Number": "12",
+      "Original Order": "173",
+      "Artist": "ear",
+      "Song": "Coil",
+      "Artist_Song_Together": "ear - \"Coil\"",
+      "Rand Number": "0.4137098583",
+      "Main Artist Country": "USA 🇺🇸",
+      "Featured Artist Country": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 115,
+      "Pool Number": "12",
+      "Original Order": "61",
+      "Artist": "Lij",
+      "Song": "secondary",
+      "Artist_Song_Together": "Lij - \"secondary\"",
+      "Rand Number": "0.4148102081",
+      "Main Artist Country": "USA 🇺🇸",
+      "Featured Artist Country": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 116,
+      "Pool Number": "12",
+      "Original Order": "150",
+      "Artist": "Shygirl",
+      "Song": "Mantra",
+      "Artist_Song_Together": "Shygirl - \"Mantra\"",
+      "Rand Number": "0.4153386402",
+      "Main Artist Country": "UK 🇬🇧",
+      "Featured Artist Country": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 117,
+      "Pool Number": "12",
+      "Original Order": "245",
+      "Artist": "Marina Herlop ft. Adri Goor",
+      "Song": "Vas volant",
+      "Artist_Song_Together": "Marina Herlop ft. Adri Goor - \"Vas volant\"",
+      "Rand Number": "0.4187114262",
+      "Main Artist Country": "Spain 🇪🇸",
+      "Featured Artist Country": "Spain 🇪🇸",
+      "Song Language": "Instrumental"
+    },
+    {
+      "row": 118,
+      "Pool Number": "12",
+      "Original Order": "279",
+      "Artist": "Zukenee",
+      "Song": "SUICIDE NOTE",
+      "Artist_Song_Together": "Zukenee - \"SUICIDE NOTE\"",
+      "Rand Number": "0.4197516239",
+      "Main Artist Country": "USA 🇺🇸",
+      "Featured Artist Country": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 119,
+      "Pool Number": "12",
+      "Original Order": "155",
+      "Artist": "Sylvan Esso",
+      "Song": "",
+      "Artist_Song_Together": "Sylvan Esso -",
+      "Rand Number": "0.4225250992",
+      "Main Artist Country": "USA 🇺🇸",
+      "Featured Artist Country": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 120,
+      "Pool Number": "12",
+      "Original Order": "176",
+      "Artist": "Lala Lala",
+      "Song": "Even Mountains Erode",
+      "Artist_Song_Together": "Lala Lala - \"Even Mountains Erode\"",
+      "Rand Number": "0.4228849389",
+      "Main Artist Country": "USA 🇺🇸",
+      "Featured Artist Country": "",
+      "Song Language": "English"
+    }
+  ]
+}
