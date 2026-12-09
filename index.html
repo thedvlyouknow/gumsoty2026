@@ -50,6 +50,14 @@
   <p class="noscript">This site needs JavaScript to switch between the Tidal and Spotify playlists.</p>
 </noscript>
 
+<script>
+  // Opened straight from disk? Browsers refuse fetch() on a file:// page, so pull
+  // in the inlined copy of the data instead. Served over http the pool files are
+  // still fetched one at a time, which keeps the first paint small.
+  if (window.location.protocol === 'file:') {
+    document.write('<script src="data/site.js"><\/script>');
+  }
+</script>
 <script src="assets/app.js"></script>
 </body>
 </html>

@@ -93,6 +93,14 @@
 
   /* ---------------- data ---------------- */
 
+  /*
+   * Opened straight from disk (index.html in a browser tab), the page cannot
+   * fetch() its JSON, so the build step also writes data/site.js, which puts
+   * every file in window.SOTY_DATA. Served over http the pool files are still
+   * fetched one at a time.
+   */
+  var BUNDLE = window.SOTY_DATA && window.SOTY_DATA.files ? window.SOTY_DATA.files : null;
+
   function fetchJSON(url) {
     return window.fetch(url).then(function (response) {
       if (!response.ok) {
@@ -104,9 +112,20 @@
     });
   }
 
+  function loadJSON(relativePath) {
+    if (BUNDLE) {
+      var packed = BUNDLE[relativePath];
+      if (packed) return Promise.resolve(packed);
+      var miss = new Error('404 ' + relativePath);
+      miss.notFound = true;
+      return Promise.reject(miss);
+    }
+    return fetchJSON(new URL(relativePath, BASE));
+  }
+
   function loadPool(entry) {
     if (poolCache.has(entry.file)) return poolCache.get(entry.file);
-    var promise = fetchJSON(new URL(entry.file, BASE)).catch(function (error) {
+    var promise = loadJSON(entry.file).catch(function (error) {
       poolCache.delete(entry.file);
       throw error;
     });
@@ -587,7 +606,7 @@
 
     applyService(currentService());
 
-    fetchJSON(new URL('data/manifest.json', BASE)).then(function (data) {
+    loadJSON('data/manifest.json').then(function (data) {
       manifest = data;
       dom.meta.textContent = 'Bracket data updated ' + prettyDate(data.generated_at);
       if (Array.isArray(data.services) && data.services.length) {
