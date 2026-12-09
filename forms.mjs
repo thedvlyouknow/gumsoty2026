@@ -36,12 +36,10 @@ for (const [id, group] of forms) {
   const form = JSON.parse(json)[1];
   const items = form[1];
   // Item layout: [id, title, description, type, [[entryId, options, required, [rowLabel]], ...]]
-  const username = items.find((q) => q[3] === 0 && /username/i.test(q[1]))?.[4][0][0];
   const grids = items.filter((q) => q[3] === 7);
   const numbers = group.map((p) => p.data.pool).join(', ');
   console.log(`\n${form[8]}  (pools ${numbers})`);
   if (grids.length !== group.length) throw new Error(`form has ${grids.length} ranking grids for ${group.length} pools`);
-  if (!username) console.log('  no username question found; the username will not be filled in');
 
   grids.forEach((grid, i) => {
     const { file, data } = group[i];
@@ -55,7 +53,6 @@ for (const [id, group] of forms) {
         console.log(`  pool ${data.pool} song ${j + 1}: form says ${JSON.stringify(row[3][0])}, pool file says ${JSON.stringify(track.Artist_Song_Together)}`);
       }
     });
-    data.vote_username_entry = username ? String(username) : null;
     data.vote_entries = rows.map((row) => String(row[0]));
     writeFileSync(file, JSON.stringify(data, null, 2) + '\n');
     console.log(`  pool ${data.pool}: saved ${rows.length} question IDs`);

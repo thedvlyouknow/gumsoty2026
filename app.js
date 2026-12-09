@@ -100,8 +100,7 @@ function ballot(round, entry, pool) {
       ${mine ? '<span class="dim">Ranked ✓</span>' : ''}</p>
     <p class="dim">The voting form for this pool covers pools
       ${group.map((p) => `<a href="${href(round, p)}">${p.pool}${savedOrder(round, p) ? ' ✓' : ''}</a>`).join(', ')}.</p>
-    <p><input id="username" placeholder="Gumheads username" value="${esc(store.get('gumsoty.username') || '')}">
-      <button class="vote" data-act="form">Open voting form · ${done.length} of ${group.length} ranked</button></p>`;
+    <p><button class="vote" data-act="form">Open voting form · ${done.length} of ${group.length} ranked</button></p>`;
 }
 
 function rankList(pool, order) {
@@ -119,12 +118,10 @@ async function openForm(round, entry) {
   const win = window.open('', '_blank'); // opened now, inside the click, so pop-up blockers allow it
   const url = new URL(entry.vote);
   url.search = 'usp=pp_url';
-  const name = store.get('gumsoty.username');
   for (const p of formPools(round, entry)) {
     const order = savedOrder(round, p);
     if (!order) continue;
     const data = await getJSON(p.file);
-    if (name && data.vote_username_entry) url.searchParams.set(`entry.${data.vote_username_entry}`, name);
     data.tracks.forEach((t, i) => url.searchParams.set(`entry.${data.vote_entries[i]}`, order.indexOf(t.row) + 1));
   }
   if (win) { win.opener = null; win.location = url.href; } else location.href = url.href;
@@ -198,10 +195,6 @@ $('pool').addEventListener('click', (e) => {
   if (act === 'save') store.set(rankKey(round, entry), [...document.querySelectorAll('#rank li')].map((li) => Number(li.dataset.row)));
   ranking = act === 'rank';
   render();
-});
-
-$('pool').addEventListener('input', (e) => {
-  if (e.target.id === 'username') store.set('gumsoty.username', e.target.value.trim());
 });
 
 // Dragging by the ☰ handle; pointer events cover mouse and touch alike.
