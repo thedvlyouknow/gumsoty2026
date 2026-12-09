@@ -35,7 +35,6 @@ const rounds = readdirSync('rounds', { withFileTypes: true })
       title,
       name: info.name || title,
       active: info.active_round === true,
-      vote: /^https:\/\//.test(info.vote_url) ? info.vote_url : '',
       note: info.note || '',
       order: info.order ?? numberIn(slug),
       pools,

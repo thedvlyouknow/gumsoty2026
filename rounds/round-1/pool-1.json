@@ -1,6 +1,7 @@
 {
   "pool": 1,
   "title": "SOTY 2026 Round 1 Pool 1",
+  "vote_url": "",
   "source_csv": "round-1.csv",
   "tidal_playlist_url": "https://tidal.com/browse/playlist/4ccb2c3b-5131-4cce-8edb-91c989ec83a6",
   "tidal_playlist_id": "4ccb2c3b-5131-4cce-8edb-91c989ec83a6",

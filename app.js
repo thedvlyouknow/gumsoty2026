@@ -65,11 +65,13 @@ function renderPool(round, entry, pool) {
   const id = encodeURIComponent(pool[`${svc}_playlist_id`]);
   const embed = svc === 'spotify' ? `https://open.spotify.com/embed/playlist/${id}` : `https://embed.tidal.com/playlists/${id}`;
   const tracks = pool.tracks || [];
+  const vote = /^https:\/\//.test(pool.vote_url) ? pool.vote_url : '';
   const missing = pool[`${svc}_missing`]?.length || 0;
   const i = round.pools.indexOf(entry);
   const [prev, next] = [round.pools[i - 1], round.pools[i + 1]];
 
   $('pool').innerHTML = `<h1>${esc(round.title)} · Pool ${entry.pool}</h1>`
+    + (vote ? `<p><a class="vote" href="${esc(vote)}" target="_blank" rel="noopener">Vote on Pool ${entry.pool}</a></p>` : '')
     + (round.note ? `<p class="dim">${esc(round.note)}</p>` : '')
     + (url
       ? `<p${missing ? ' class="missing"' : ''}>${tracks.length - missing} of ${tracks.length} songs on ${name} ·
@@ -90,8 +92,6 @@ async function render() {
   $('rounds').innerHTML = manifest.rounds
     .filter((r) => r.pools.length)
     .map((r) => `${link(r, r.pools[0], r === at.round)}${r.active ? '☆ ' : ''}${esc(r.name)}</a>`).join('');
-  $('vote').innerHTML = at.round?.vote
-    ? `<a href="${esc(at.round.vote)}" target="_blank" rel="noopener">Vote: ${esc(at.round.name)}</a>` : '';
 
   if (!at.pool) {
     $('pools').innerHTML = '';
