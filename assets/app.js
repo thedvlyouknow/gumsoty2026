@@ -151,14 +151,6 @@
     };
   }
 
-  function playlistHref(data) {
-    if (data.url) return data.url;
-    if (!data.id) return '';
-    return data.service === 'spotify'
-      ? 'https://open.spotify.com/playlist/' + encodeURIComponent(data.id)
-      : 'https://www.tidal.com/playlist/' + encodeURIComponent(data.id);
-  }
-
   function embedHref(data) {
     if (!data.id) return '';
     return data.service === 'spotify'
@@ -265,27 +257,10 @@
   }
 
   function renderPlaylistBlock(data, service) {
-    var href = playlistHref(data);
-    var actions = [];
-    if (href) {
-      actions.push('<a class="btn btn-primary" href="' + esc(href) + '" target="_blank" rel="noopener">Open on '
-        + esc(LABEL[service]) + '</a>');
-    } else {
-      actions.push('<span class="btn btn-disabled">No ' + esc(LABEL[service]) + ' playlist yet'
-        + (data.lastRun ? ' &middot; last run: ' + esc(data.lastRun) : '') + '</span>');
-    }
-    if (data.present && data.missing.length) {
-      actions.push('<span class="btn">' + data.missing.length + ' song' + plural(data.missing.length, '', 's')
-        + ' not on ' + esc(LABEL[service]) + '</span>');
-    }
-
     var embed = embedHref(data);
-    var player = embed
-      ? '<div class="embed"><iframe title="' + esc(LABEL[service]) + ' playlist" src="' + esc(embed)
-        + '" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>'
-      : '';
-
-    return '<div class="actions">' + actions.join('') + '</div>' + player;
+    if (!embed) return '';
+    return '<div class="embed"><iframe title="' + esc(LABEL[service]) + ' playlist" src="' + esc(embed)
+      + '" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>';
   }
 
   /* ctx: { service, otherService, otherHasData, missingRows, otherMissingRows,
@@ -302,12 +277,10 @@
     var title = song || known;
 
     var flags = [];
-    var order = clean(track['Original Order']);
-    if (order) flags.push('nomination #' + esc(order));
+    var language = clean(track['Song Language']);
+    if (language) flags.push(esc(language));
     var country = clean(track['Main Artist Country']);
     if (country) flags.push(esc(country));
-    var language = clean(track['Song Language']);
-    if (language && language !== 'English') flags.push(esc(language));
 
     var side = [];
     if (isMissing) {
@@ -509,18 +482,17 @@
     html.push(renderPlaylistBlock(data, service));
 
     if (!data.present) {
-      html.push('<div class="empty" style="margin-top:16px">No ' + esc(LABEL[service])
-        + ' playlist has been generated for this pool yet. Switch services, or check back after the next run.</div>');
+      html.push('<div class="empty">No ' + esc(LABEL[service]) + ' playlist for this pool yet.</div>');
     }
 
+    html.push(renderMissingPanel(data, service));
+
     if (tracks.length) {
-      html.push('<h2 class="section-title">Track order <span>as it appears in the playlist</span></h2>');
+      html.push('<h2 class="section-title">Track order</h2>');
       html.push('<ul class="tracks">' + tracks.map(function (track, index) {
         return renderTrack(track, index, context);
       }).join('') + '</ul>');
     }
-
-    html.push(renderMissingPanel(data, service));
 
     var index = round.pools.indexOf(entry);
     var prev = index > 0 ? round.pools[index - 1] : null;
