@@ -315,7 +315,13 @@
 
   /* ---------------------------------------------------------------- players */
 
-  var BANDCAMP_BASE = 'https://bandcamp.com/EmbeddedPlayer/';
+  var EMBED_NOTE = {
+    bandcamp: 'Bandcamp',
+    youtube: 'YouTube',
+    spotify: 'Spotify',
+    tidal: 'Tidal',
+    other: 'Embedded player'
+  };
 
   function youTubeId(href) {
     if (!href) return '';
@@ -332,12 +338,20 @@
     return '';
   }
 
-  function bandcampId(source) {
+  /**
+   * Bandcamp's share dialog hands over a whole <iframe> block, so a pool file
+   * can carry it as-is in `bandcamp_embed`. Only its src is read - the frame is
+   * rebuilt with this site's own title and attributes. A bare URL works too.
+   */
+  function embedSrc(source) {
     if (!source || typeof source !== 'object') return '';
-    var candidates = [source.bandcamp_track_id, source.track_id, source.bandcamp_id];
-    for (var i = 0; i < candidates.length; i++) {
-      var value = String(candidates[i] === 0 || candidates[i] ? candidates[i] : '');
-      if (/^\d{4,}$/.test(value)) return value;
+    var values = [source.bandcamp_embed, source.embed, source.embed_url];
+    for (var i = 0; i < values.length; i++) {
+      var value = clean(values[i]);
+      if (!value) continue;
+      var frame = /<iframe[^>]*\ssrc="([^"]+)"/i.exec(value);
+      var src = frame ? frame[1] : value;
+      if (/^https:\/\//.test(src)) return src;
     }
     return '';
   }
@@ -352,27 +366,17 @@
 
   /**
    * Decide whether a missing song can be played inline, and from where.
-   * Order of preference: an explicit embed URL in the data, a Bandcamp player
-   * built from a track id, then a YouTube video taken from any link on the row.
+   * Order of preference: an embed in the data (a Bandcamp iframe block or a bare
+   * player URL), then a YouTube video taken from any link on the row.
    * @returns {{src: string, kind: string, note: string}|null}
    */
   function embedFor(entry, replacement) {
     var sources = [entry, replacement];
     for (var i = 0; i < sources.length; i++) {
-      var src = clean(sources[i] && (sources[i].embed || sources[i].embed_url));
-      if (src && /^https?:\/\//.test(src)) {
-        return { src: src, kind: playerKind(src), note: 'embedded from the pool data' };
-      }
-    }
-    for (var j = 0; j < sources.length; j++) {
-      var id = bandcampId(sources[j]);
-      if (id) {
-        return {
-          src: BANDCAMP_BASE + 'track=' + id + '/size=large/bgcol=1a1e25/linkcol=ffffff/artwork=small/transparent=true/',
-          kind: 'bandcamp',
-          note: 'Bandcamp'
-        };
-      }
+      var src = embedSrc(sources[i]);
+      if (!src) continue;
+      var kind = playerKind(src);
+      return { src: src, kind: kind, note: EMBED_NOTE[kind] || 'Embedded player' };
     }
     for (var k = 0; k < sources.length; k++) {
       var video = youTubeId(clean(sources[k] && (sources[k].link || sources[k].youtube || sources[k].url)));
