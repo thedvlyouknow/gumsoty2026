@@ -6,11 +6,11 @@
   "tidal_playlist_url": "https://tidal.com/browse/playlist/d0d27264-0e3b-4720-a9eb-4ac060017ccd",
   "tidal_playlist_id": "d0d27264-0e3b-4720-a9eb-4ac060017ccd",
   "tidal_tracks_total": 10,
-  "tidal_tracks_found": 9,
+  "tidal_tracks_found": 10,
   "tidal_missing": [],
   "tidal_replacement": {},
   "tidal_last_run": "created playlist",
-  "tidal_updated_at": "2026-12-09T01:31:12-06:00",
+  "tidal_updated_at": "2026-12-09T02:23:38-06:00",
   "tracks": [
     {
       "row": 211,
