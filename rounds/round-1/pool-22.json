@@ -1,0 +1,158 @@
+{
+  "pool": 22,
+  "title": "SOTY 2026 Round 1 Pool 22",
+  "source_csv": "round-1.csv",
+  "tidal_playlist_url": "https://tidal.com/browse/playlist/d0d27264-0e3b-4720-a9eb-4ac060017ccd",
+  "tidal_playlist_id": "d0d27264-0e3b-4720-a9eb-4ac060017ccd",
+  "tidal_tracks_total": 10,
+  "tidal_tracks_found": 9,
+  "tidal_missing": [
+    {
+      "row": 213,
+      "artist": "⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ",
+      "song": "☼⃝☼ ⃝͢ ̢⃝͜ ☼⃝☼⃝:̴͓̞̑̌̂̆̊͋̀:̸͎̟̯̂̓̌:̶̢͙͙͕̠̩͆(̷̮͍͚̫͚͂̍)̵̳̗̊(ㅍ◟ㅍ)აِّّْٕٔٓٓ ˓˚✧₊⁎❝᷀ົཽ*ೃ:(꒡͡ ❝᷀ົཽ ꉺლ༽༼இ•̛)ྀ◞ ༎ຶ ̟̞̝̜̙̘̗̖҉̵̴̨̧̢̡̼̻̺̹̳̲̱̰̯̮̭̬̫̪̩̦̥̤̣̠҈͈͇͉͍͎͓͔͕͖͙͚͜͢͢͢͢͢͢͢͢͢͢͢͢͢͢ͅ ⦁ ⦁ ⦁ ༽ৣৢ؞ৢ؞ؖ ཥ•̫͡•ཤꉺ༽♡(•ི̛ᴗ͇ˊ̑⁾ ἴृ ⁽(༽۩۪؞ءؙۜؖۛ ّّٕٓٔٓٙٓ͡༼Ծɷ༼(⁽*(ू•‧̫",
+      "closest_match": ""
+    }
+  ],
+  "tidal_replacement": {
+    "row 213": {
+      "artist": "⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ",
+      "song": "☼⃝☼ ⃝͢ ̢⃝͜ ☼⃝☼⃝:̴͓̞̑̌̂̆̊͋̀:̸͎̟̯̂̓̌:̶̢͙͙͕̠̩͆(̷̮͍͚̫͚͂̍)̵̳̗̊(ㅍ◟ㅍ)აِّّْٕٔٓٓ ˓˚✧₊⁎❝᷀ົཽ*ೃ:(꒡͡ ❝᷀ົཽ ꉺლ༽༼இ•̛)ྀ◞ ༎ຶ ̟̞̝̜̙̘̗̖҉̵̴̨̧̢̡̼̻̺̹̳̲̱̰̯̮̭̬̫̪̩̦̥̤̣̠҈͈͇͉͍͎͓͔͕͖͙͚͜͢͢͢͢͢͢͢͢͢͢͢͢͢͢ͅ ⦁ ⦁ ⦁ ༽ৣৢ؞ৢ؞ؖ ཥ•̫͡•ཤꉺ༽♡(•ི̛ᴗ͇ˊ̑⁾ ἴृ ⁽(༽۩۪؞ءؙۜؖۛ ّّٕٓٔٓٙٓ͡༼Ծɷ༼(⁽*(ू•‧̫",
+      "link": null
+    }
+  },
+  "tidal_last_run": "created playlist",
+  "tidal_updated_at": "2026-12-09T01:31:12-06:00",
+  "tracks": [
+    {
+      "row": 211,
+      "Pool Number": "22",
+      "Original Order": "208",
+      "Artist": "Jam City ft. Sølv",
+      "Song": "Lucky",
+      "Artist_Song_Together": "Jam City ft. Sølv - \"Lucky\"",
+      "Rand Number": "0.7673773942",
+      "Main Artist Country": "UK 🇬🇧",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 212,
+      "Pool Number": "22",
+      "Original Order": "251",
+      "Artist": "Boy Harsher",
+      "Song": "Jeans",
+      "Artist_Song_Together": "Boy Harsher - \"Jeans\"",
+      "Rand Number": "0.7678351675",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 213,
+      "Pool Number": "22",
+      "Original Order": "105",
+      "Artist": "⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ",
+      "Song": "☼⃝☼ ⃝͢ ̢⃝͜ ☼⃝☼⃝:̴͓̞̑̌̂̆̊͋̀:̸͎̟̯̂̓̌:̶̢͙͙͕̠̩͆(̷̮͍͚̫͚͂̍)̵̳̗̊(ㅍ◟ㅍ)აِّّْٕٔٓٓ ˓˚✧₊⁎❝᷀ົཽ*ೃ:(꒡͡ ❝᷀ົཽ ꉺლ༽༼இ•̛)ྀ◞ ༎ຶ ̟̞̝̜̙̘̗̖҉̵̴̨̧̢̡̼̻̺̹̳̲̱̰̯̮̭̬̫̪̩̦̥̤̣̠҈͈͇͉͍͎͓͔͕͖͙͚͜͢͢͢͢͢͢͢͢͢͢͢͢͢͢ͅ ⦁ ⦁ ⦁ ༽ৣৢ؞ৢ؞ؖ ཥ•̫͡•ཤꉺ༽♡(•ི̛ᴗ͇ˊ̑⁾ ἴृ ⁽(༽۩۪؞ءؙۜؖۛ ّّٕٓٔٓٙٓ͡༼Ծɷ༼(⁽*(ू•‧̫",
+      "Artist_Song_Together": "⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ - \"☼⃝☼ ⃝͢ ̢⃝͜ ☼⃝☼⃝:̴͓̞̑̌̂̆̊͋̀:̸͎̟̯̂̓̌:̶̢͙͙͕̠̩͆(̷̮͍͚̫͚͂̍)̵̳̗̊(ㅍ◟ㅍ)აِّّْٕٔٓٓ ˓˚✧₊⁎❝᷀ົཽ*ೃ:(꒡͡ ❝᷀ົཽ ꉺლ༽༼இ•̛)ྀ◞ ༎ຶ ̟̞̝̜̙̘̗̖҉̵̴̨̧̢̡̼̻̺̹̳̲̱̰̯̮̭̬̫̪̩̦̥̤̣̠҈͈͇͉͍͎͓͔͕͖͙͚͜͢͢͢͢͢͢͢͢͢͢͢͢͢͢ͅ ⦁ ⦁ ⦁ ༽ৣৢ؞ৢ؞ؖ ཥ•̫͡•ཤꉺ༽♡(•ི̛ᴗ͇ˊ̑⁾ ἴृ ⁽(༽۩۪؞ءؙۜؖۛ ّّٕٓٔٓٙٓ͡༼Ծɷ༼(⁽*(ू•‧̫\"",
+      "Rand Number": "0.769346398",
+      "Main Artist Country": "UK 🇬🇧",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 214,
+      "Pool Number": "22",
+      "Original Order": "232",
+      "Artist": "The New Pornographers",
+      "Song": "Votive",
+      "Artist_Song_Together": "The New Pornographers - \"Votive\"",
+      "Rand Number": "0.7733031034",
+      "Main Artist Country": "Canada 🇨🇦",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 215,
+      "Pool Number": "22",
+      "Original Order": "81",
+      "Artist": "Aya Nakamura",
+      "Song": "No Stress",
+      "Artist_Song_Together": "Aya Nakamura - \"No Stress\"",
+      "Rand Number": "0.7749196253",
+      "Main Artist Country": "France 🇫🇷 / Mali 🇲🇱",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "French"
+    },
+    {
+      "row": 216,
+      "Pool Number": "22",
+      "Original Order": "162",
+      "Artist": "Tyla",
+      "Song": "KISS",
+      "Artist_Song_Together": "Tyla - \"KISS\"",
+      "Rand Number": "0.7785189477",
+      "Main Artist Country": "South Africa 🇿🇦",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 217,
+      "Pool Number": "22",
+      "Original Order": "20",
+      "Artist": "Genital Shame",
+      "Song": "I Want to Die Before You",
+      "Artist_Song_Together": "Genital Shame - \"I Want to Die Before You\"",
+      "Rand Number": "0.7822276711",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 218,
+      "Pool Number": "22",
+      "Original Order": "12",
+      "Artist": "Armlock",
+      "Song": "Strobe",
+      "Artist_Song_Together": "Armlock - \"Strobe\"",
+      "Rand Number": "0.7826049402",
+      "Main Artist Country": "Australia 🇦🇺",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 219,
+      "Pool Number": "22",
+      "Original Order": "140",
+      "Artist": "Open Mike Eagle & Kenny Segal",
+      "Song": "Doomed!",
+      "Artist_Song_Together": "Open Mike Eagle & Kenny Segal - \"Doomed!\"",
+      "Rand Number": "0.7838910329",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "USA 🇺🇲",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 220,
+      "Pool Number": "22",
+      "Original Order": "148",
+      "Artist": "Robyn",
+      "Song": "Talk To Me",
+      "Artist_Song_Together": "Robyn - \"Talk To Me\"",
+      "Rand Number": "0.7877407126",
+      "Main Artist Country": "Sweden 🇸🇪",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    }
+  ]
+}

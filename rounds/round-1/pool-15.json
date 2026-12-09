@@ -1,0 +1,159 @@
+{
+  "pool": 15,
+  "title": "SOTY 2026 Round 1 Pool 15",
+  "source_csv": "round-1.csv",
+  "tidal_playlist_url": "https://tidal.com/browse/playlist/bd4c7651-4ce7-4ac4-87e1-213c58243b86",
+  "tidal_playlist_id": "bd4c7651-4ce7-4ac4-87e1-213c58243b86",
+  "tidal_tracks_total": 10,
+  "tidal_tracks_found": 9,
+  "tidal_missing": [
+    {
+      "row": 145,
+      "artist": "Chuquimamani-Condori",
+      "song": "Sartayaña Salay",
+      "closest_match": "La Saya - Tupay"
+    }
+  ],
+  "tidal_replacement": {
+    "row 145": {
+      "artist": "Chuquimamani-Condori",
+      "song": "Sartayaña Salay",
+      "link": "https://chuquimamani-condori.bandcamp.com/track/sartaya-a-salay",
+      "bandcamp_embed": "<iframe style=\"border: 0; width: 100%; height: 120px;\" src=\"https://bandcamp.com/EmbeddedPlayer/track=1827318674/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\" seamless><a href=\"https://chuquimamani-condori.bandcamp.com/track/sartaya-a-salay\">Sartayaña Salay by Chuquimamani-Condori</a></iframe>"
+    }
+  },
+  "tidal_last_run": "created playlist",
+  "tidal_updated_at": "2026-12-09T01:31:01-06:00",
+  "tracks": [
+    {
+      "row": 141,
+      "Pool Number": "15",
+      "Original Order": "92",
+      "Artist": "Converge",
+      "Song": "To Feel Something",
+      "Artist_Song_Together": "Converge - \"To Feel Something\"",
+      "Rand Number": "0.5299647737",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 142,
+      "Pool Number": "15",
+      "Original Order": "21",
+      "Artist": "Bby Eco",
+      "Song": "Ivy",
+      "Artist_Song_Together": "Bby Eco - \"Ivy\"",
+      "Rand Number": "0.5305642678",
+      "Main Artist Country": "Netherlands 🇳🇱",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 143,
+      "Pool Number": "15",
+      "Original Order": "167",
+      "Artist": "Wishy",
+      "Song": "All The Rage",
+      "Artist_Song_Together": "Wishy - \"All The Rage\"",
+      "Rand Number": "0.5311445391",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 144,
+      "Pool Number": "15",
+      "Original Order": "54",
+      "Artist": "yeule",
+      "Song": "Hystérique",
+      "Artist_Song_Together": "yeule - \"Hystérique\"",
+      "Rand Number": "0.533217214",
+      "Main Artist Country": "Singapore 🇸🇬",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 145,
+      "Pool Number": "15",
+      "Original Order": "52",
+      "Artist": "Chuquimamani-Condori",
+      "Song": "Sartayaña Salay",
+      "Artist_Song_Together": "Chuquimamani-Condori - \"Sartayaña Salay\"",
+      "Rand Number": "0.5333840327",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 146,
+      "Pool Number": "15",
+      "Original Order": "120",
+      "Artist": "Jessie Ware",
+      "Song": "I Could Get Used to This",
+      "Artist_Song_Together": "Jessie Ware - \"I Could Get Used to This\"",
+      "Rand Number": "0.5443228435",
+      "Main Artist Country": "UK 🇬🇧",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 147,
+      "Pool Number": "15",
+      "Original Order": "211",
+      "Artist": "Lizzy McAlpine",
+      "Song": "Over country",
+      "Artist_Song_Together": "Lizzy McAlpine - \"Over country\"",
+      "Rand Number": "0.5449382854",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 148,
+      "Pool Number": "15",
+      "Original Order": "141",
+      "Artist": "Phoebe Bridgers",
+      "Song": "Bobby",
+      "Artist_Song_Together": "Phoebe Bridgers - \"Bobby\"",
+      "Rand Number": "0.5485802293",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 149,
+      "Pool Number": "15",
+      "Original Order": "90",
+      "Artist": "Chat Pile",
+      "Song": "PEN I S MALL",
+      "Artist_Song_Together": "Chat Pile - \"PEN I S MALL\"",
+      "Rand Number": "0.5519024211",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 150,
+      "Pool Number": "15",
+      "Original Order": "143",
+      "Artist": "Protomartyr",
+      "Song": "Sounds We Cannot Hear",
+      "Artist_Song_Together": "Protomartyr - \"Sounds We Cannot Hear\"",
+      "Rand Number": "0.5523872831",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    }
+  ]
+}

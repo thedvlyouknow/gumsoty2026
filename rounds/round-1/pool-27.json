@@ -1,0 +1,159 @@
+{
+  "pool": 27,
+  "title": "SOTY 2026 Round 1 Pool 27",
+  "source_csv": "round-1.csv",
+  "tidal_playlist_url": "https://tidal.com/browse/playlist/4734f7ee-ff7f-4a7e-840a-c61f9a15d32e",
+  "tidal_playlist_id": "4734f7ee-ff7f-4a7e-840a-c61f9a15d32e",
+  "tidal_tracks_total": 10,
+  "tidal_tracks_found": 9,
+  "tidal_missing": [
+    {
+      "row": 267,
+      "artist": "friends&",
+      "song": "Angel from Montgomery // devil with discouraged borderline personality disorder extorts to negotiate @ the sympathy strike // iM_NoT_ArGuInG_WiTh_mY_BoSs_iM_StArTiNg_aN_OpEn_dIaLoGuE",
+      "closest_match": ""
+    }
+  ],
+  "tidal_replacement": {
+    "row 267": {
+      "artist": "friends&",
+      "song": "Angel from Montgomery // devil with discouraged borderline personality disorder extorts to negotiate @ the sympathy strike // iM_NoT_ArGuInG_WiTh_mY_BoSs_iM_StArTiNg_aN_OpEn_dIaLoGuE",
+      "link": "https://dawk26.bandcamp.com/track/angel-from-montgomery-devil-w-discouraged-borderline-personality-disorder-extorts-to-negotiate-the-sympathy-strike-im-not-arguing-with-my-boss-im-starting-an-open-dialogue",
+      "bandcamp_embed": "<iframe style=\"border: 0; width: 100%; height: 120px;\" src=\"https://bandcamp.com/EmbeddedPlayer/album=2206253478/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=961222781/transparent=true/\" seamless><a href=\"https://dawk26.bandcamp.com/album/folx\">folx by friends&amp;</a></iframe>"
+    }
+  },
+  "tidal_last_run": "created playlist",
+  "tidal_updated_at": "2026-12-09T01:31:14-06:00",
+  "tracks": [
+    {
+      "row": 261,
+      "Pool Number": "27",
+      "Original Order": "94",
+      "Artist": "Danny L Harle ft. Caroline Polachek",
+      "Song": "On & On",
+      "Artist_Song_Together": "Danny L Harle ft. Caroline Polachek - \"On & On\"",
+      "Rand Number": "0.9187410253",
+      "Main Artist Country": "UK 🇬🇧",
+      "Featured Artist Country": "USA 🇺🇲",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 262,
+      "Pool Number": "27",
+      "Original Order": "270",
+      "Artist": "The Strokes",
+      "Song": "Lonely in the Future",
+      "Artist_Song_Together": "The Strokes - \"Lonely in the Future\"",
+      "Rand Number": "0.9197708744",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 263,
+      "Pool Number": "27",
+      "Original Order": "112",
+      "Artist": "Grumpy",
+      "Song": "OBL",
+      "Artist_Song_Together": "Grumpy - \"OBL\"",
+      "Rand Number": "0.9215619507",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 264,
+      "Pool Number": "27",
+      "Original Order": "101",
+      "Artist": "Emma Ruth Rundle",
+      "Song": "Enough",
+      "Artist_Song_Together": "Emma Ruth Rundle - \"Enough\"",
+      "Rand Number": "0.9289164502",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 265,
+      "Pool Number": "27",
+      "Original Order": "198",
+      "Artist": "Death Cab for Cutie",
+      "Song": "Trap Door",
+      "Artist_Song_Together": "Death Cab for Cutie - \"Trap Door\"",
+      "Rand Number": "0.9329304154",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 266,
+      "Pool Number": "27",
+      "Original Order": "57",
+      "Artist": "Father John Misty",
+      "Song": "The X-panded Universe",
+      "Artist_Song_Together": "Father John Misty - \"The X-panded Universe\"",
+      "Rand Number": "0.9397668712",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 267,
+      "Pool Number": "27",
+      "Original Order": "174",
+      "Artist": "friends&",
+      "Song": "Angel from Montgomery // devil with discouraged borderline personality disorder extorts to negotiate @ the sympathy strike // iM_NoT_ArGuInG_WiTh_mY_BoSs_iM_StArTiNg_aN_OpEn_dIaLoGuE",
+      "Artist_Song_Together": "friends& - \"Angel from Montgomery // devil with discouraged borderline personality disorder extorts to negotiate @ the sympathy strike // iM_NoT_ArGuInG_WiTh_mY_BoSs_iM_StArTiNg_aN_OpEn_dIaLoGuE\"",
+      "Rand Number": "0.9432782481",
+      "Main Artist Country": "Canada 🇨🇦",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 268,
+      "Pool Number": "27",
+      "Original Order": "183",
+      "Artist": "Nondi_",
+      "Song": "Tree Festival",
+      "Artist_Song_Together": "Nondi_ - \"Tree Festival\"",
+      "Rand Number": "0.9499733752",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 269,
+      "Pool Number": "27",
+      "Original Order": "125",
+      "Artist": "Kelela",
+      "Song": "idea 1",
+      "Artist_Song_Together": "Kelela - \"idea 1\"",
+      "Rand Number": "0.9509022799",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 270,
+      "Pool Number": "27",
+      "Original Order": "169",
+      "Artist": "XG",
+      "Song": "O.R.B. (Obviously Reads Bro)",
+      "Artist_Song_Together": "XG - \"O.R.B. (Obviously Reads Bro)\"",
+      "Rand Number": "0.9610841339",
+      "Main Artist Country": "Japan 🇯🇵",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    }
+  ]
+}

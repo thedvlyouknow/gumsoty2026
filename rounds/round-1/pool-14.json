@@ -1,0 +1,158 @@
+{
+  "pool": 14,
+  "title": "SOTY 2026 Round 1 Pool 14",
+  "source_csv": "round-1.csv",
+  "tidal_playlist_url": "https://tidal.com/browse/playlist/50438bc6-89e0-4d24-af2f-915111f91057",
+  "tidal_playlist_id": "50438bc6-89e0-4d24-af2f-915111f91057",
+  "tidal_tracks_total": 10,
+  "tidal_tracks_found": 9,
+  "tidal_missing": [
+    {
+      "row": 134,
+      "artist": "Panda Bear & Sonic Boom",
+      "song": "Like a moth to a flame",
+      "closest_match": "Like a Moth to a Flame - Sylvaine"
+    }
+  ],
+  "tidal_replacement": {
+    "row 134": {
+      "artist": "Panda Bear & Sonic Boom",
+      "song": "Like a moth to a flame",
+      "link": "https://www.youtube.com/watch?v=uqUB42zCcuM&t=2037s"
+    }
+  },
+  "tidal_last_run": "created playlist",
+  "tidal_updated_at": "2026-12-09T01:31:01-06:00",
+  "tracks": [
+    {
+      "row": 131,
+      "Pool Number": "14",
+      "Original Order": "188",
+      "Artist": "Twisted Teens",
+      "Song": "Is It Real?",
+      "Artist_Song_Together": "Twisted Teens - \"Is It Real?\"",
+      "Rand Number": "0.4698376534",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 132,
+      "Pool Number": "14",
+      "Original Order": "43",
+      "Artist": "The War On Drugs",
+      "Song": "Who's That",
+      "Artist_Song_Together": "The War On Drugs - \"Who's That\"",
+      "Rand Number": "0.4746008783",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 133,
+      "Pool Number": "14",
+      "Original Order": "1",
+      "Artist": "Ruusut",
+      "Song": "Silkkikukkia",
+      "Artist_Song_Together": "Ruusut - \"Silkkikukkia\"",
+      "Rand Number": "0.4795396629",
+      "Main Artist Country": "Finland 🇫🇮",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "Finnish"
+    },
+    {
+      "row": 134,
+      "Pool Number": "14",
+      "Original Order": "262",
+      "Artist": "Panda Bear & Sonic Boom",
+      "Song": "Like a moth to a flame",
+      "Artist_Song_Together": "Panda Bear & Sonic Boom - \"Like a moth to a flame\"",
+      "Rand Number": "0.4813266392",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "UK 🇬🇧",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 135,
+      "Pool Number": "14",
+      "Original Order": "33",
+      "Artist": "A. G. Cook",
+      "Song": "Dread",
+      "Artist_Song_Together": "A. G. Cook - \"Dread\"",
+      "Rand Number": "0.4832408326",
+      "Main Artist Country": "UK 🇬🇧",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 136,
+      "Pool Number": "14",
+      "Original Order": "79",
+      "Artist": "Armand Hammer, billy woods, & E L U C I D",
+      "Song": "Deadbolts",
+      "Artist_Song_Together": "Armand Hammer, billy woods, & E L U C I D - \"Deadbolts\"",
+      "Rand Number": "0.4841215574",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "USA 🇺🇲",
+      "column 9": "USA 🇺🇲",
+      "Song Language": "English"
+    },
+    {
+      "row": 137,
+      "Pool Number": "14",
+      "Original Order": "195",
+      "Artist": "CFCF ft. Cecile Believe",
+      "Song": "Bad Song",
+      "Artist_Song_Together": "CFCF ft. Cecile Believe - \"Bad Song\"",
+      "Rand Number": "0.5069384424",
+      "Main Artist Country": "Canada 🇨🇦",
+      "Featured Artist Country": "Canada 🇨🇦",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 138,
+      "Pool Number": "14",
+      "Original Order": "205",
+      "Artist": "Westside Cowboy",
+      "Song": "Kick Stones (The Boys)",
+      "Artist_Song_Together": "Westside Cowboy - \"Kick Stones (The Boys)\"",
+      "Rand Number": "0.5113694069",
+      "Main Artist Country": "UK 🇬🇧",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 139,
+      "Pool Number": "14",
+      "Original Order": "19",
+      "Artist": "dóttir.x",
+      "Song": "whisper",
+      "Artist_Song_Together": "dóttir.x - \"whisper\"",
+      "Rand Number": "0.5188901612",
+      "Main Artist Country": "Iceland 🇮🇸",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 140,
+      "Pool Number": "14",
+      "Original Order": "258",
+      "Artist": "KARRAHBOOO ft. Zukenee",
+      "Song": "KEEP UP W ME",
+      "Artist_Song_Together": "KARRAHBOOO ft. Zukenee - \"KEEP UP W ME\"",
+      "Rand Number": "0.5191210148",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    }
+  ]
+}

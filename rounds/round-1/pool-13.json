@@ -1,0 +1,159 @@
+{
+  "pool": 13,
+  "title": "SOTY 2026 Round 1 Pool 13",
+  "source_csv": "round-1.csv",
+  "tidal_playlist_url": "https://tidal.com/browse/playlist/90e3cf01-b6cf-4429-8895-1c1d7a622e40",
+  "tidal_playlist_id": "90e3cf01-b6cf-4429-8895-1c1d7a622e40",
+  "tidal_tracks_total": 10,
+  "tidal_tracks_found": 9,
+  "tidal_missing": [
+    {
+      "row": 127,
+      "artist": "WU LYF",
+      "song": "Love Your Fate",
+      "closest_match": "Love Your Fate - The Flesh"
+    }
+  ],
+  "tidal_replacement": {
+    "row 127": {
+      "artist": "WU LYF",
+      "song": "Love Your Fate",
+      "link": "https://wulyf.bandcamp.com/track/love-your-fate",
+      "bandcamp_embed": "<iframe style=\"border: 0; width: 100%; height: 120px;\" src=\"https://bandcamp.com/EmbeddedPlayer/album=13843457/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2463886905/transparent=true/\" seamless><a href=\"https://wulyf.bandcamp.com/album/a-wave-that-will-never-break\">A Wave That Will Never Break by WU LYF</a></iframe>"
+    }
+  },
+  "tidal_last_run": "created playlist",
+  "tidal_updated_at": "2026-12-09T01:31:00-06:00",
+  "tracks": [
+    {
+      "row": 121,
+      "Pool Number": "13",
+      "Original Order": "80",
+      "Artist": "Avalon Emerson & the Charm",
+      "Song": "Jupiter and Mars",
+      "Artist_Song_Together": "Avalon Emerson & the Charm - \"Jupiter and Mars\"",
+      "Rand Number": "0.4237667368",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 122,
+      "Pool Number": "13",
+      "Original Order": "22",
+      "Artist": "jody积融",
+      "Song": "keep it in the fridge",
+      "Artist_Song_Together": "jody积融 - \"keep it in the fridge\"",
+      "Rand Number": "0.4290274732",
+      "Main Artist Country": "China 🇨🇳",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English / Mandarin"
+    },
+    {
+      "row": 123,
+      "Pool Number": "13",
+      "Original Order": "67",
+      "Artist": "dream fatigue",
+      "Song": "be your anchor",
+      "Artist_Song_Together": "dream fatigue - \"be your anchor\"",
+      "Rand Number": "0.4373314736",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 124,
+      "Pool Number": "13",
+      "Original Order": "179",
+      "Artist": "Lucy Bedroque",
+      "Song": "B.Y.O.B.",
+      "Artist_Song_Together": "Lucy Bedroque - \"B.Y.O.B.\"",
+      "Rand Number": "0.4374246945",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 125,
+      "Pool Number": "13",
+      "Original Order": "144",
+      "Artist": "Quiet Light",
+      "Song": "Berlin",
+      "Artist_Song_Together": "Quiet Light - \"Berlin\"",
+      "Rand Number": "0.4390999125",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 126,
+      "Pool Number": "13",
+      "Original Order": "40",
+      "Artist": "Wolf Alice",
+      "Song": "Hit The Sky",
+      "Artist_Song_Together": "Wolf Alice - \"Hit The Sky\"",
+      "Rand Number": "0.4398246351",
+      "Main Artist Country": "UK 🇬🇧",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 127,
+      "Pool Number": "13",
+      "Original Order": "247",
+      "Artist": "WU LYF",
+      "Song": "Love Your Fate",
+      "Artist_Song_Together": "WU LYF - \"Love Your Fate\"",
+      "Rand Number": "0.4418804592",
+      "Main Artist Country": "UK 🇬🇧",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 128,
+      "Pool Number": "13",
+      "Original Order": "18",
+      "Artist": "KiiiKiii",
+      "Song": "Candy Pink Magic Hole Flip Phone",
+      "Artist_Song_Together": "KiiiKiii - \"Candy Pink Magic Hole Flip Phone\"",
+      "Rand Number": "0.4549779288",
+      "Main Artist Country": "South Korea 🇰🇷",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "Korean"
+    },
+    {
+      "row": 129,
+      "Pool Number": "13",
+      "Original Order": "3",
+      "Artist": "venturing",
+      "Song": "Drunk Lullaby",
+      "Artist_Song_Together": "venturing - \"Drunk Lullaby\"",
+      "Rand Number": "0.4587556223",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 130,
+      "Pool Number": "13",
+      "Original Order": "255",
+      "Artist": "Fcukers",
+      "Song": "L.U.C.K.Y",
+      "Artist_Song_Together": "Fcukers - \"L.U.C.K.Y\"",
+      "Rand Number": "0.4660125962",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "pool": 20,
+  "title": "SOTY 2026 Round 1 Pool 20",
+  "source_csv": "round-1.csv",
+  "tidal_playlist_url": "https://tidal.com/browse/playlist/c46aa17e-5796-4078-bb0a-69f7baf46134",
+  "tidal_playlist_id": "c46aa17e-5796-4078-bb0a-69f7baf46134",
+  "tidal_tracks_total": 10,
+  "tidal_tracks_found": 9,
+  "tidal_missing": [
+    {
+      "row": 195,
+      "artist": "Los Thuthanaka",
+      "song": "Quta (capo-kullawada)",
+      "closest_match": "Baila Caporal - Sukay"
+    }
+  ],
+  "tidal_replacement": {
+    "row 195": {
+      "artist": "Los Thuthanaka",
+      "song": "Quta (capo-kullawada)",
+      "link": "https://losthuthanaka.bandcamp.com/track/quta-capo-kullawada",
+      "bandcamp_embed": "<iframe style=\"border: 0; width: 100%; height: 120px;\" src=\"https://bandcamp.com/EmbeddedPlayer/album=718200646/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=1628625702/transparent=true/\" seamless><a href=\"https://losthuthanaka.bandcamp.com/album/waka\">Wak&#39;a by LOS THUTHANAKA</a></iframe>"
+    }
+  },
+  "tidal_last_run": "created playlist",
+  "tidal_updated_at": "2026-12-09T01:31:02-06:00",
+  "tracks": [
+    {
+      "row": 191,
+      "Pool Number": "20",
+      "Original Order": "117",
+      "Artist": "Interpol",
+      "Song": "This Mirror Weighs a Ton",
+      "Artist_Song_Together": "Interpol - \"This Mirror Weighs a Ton\"",
+      "Rand Number": "0.6783336457",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 192,
+      "Pool Number": "20",
+      "Original Order": "142",
+      "Artist": "PISS",
+      "Song": "blocking a scene you can't remember",
+      "Artist_Song_Together": "PISS - \"blocking a scene you can't remember\"",
+      "Rand Number": "0.6794984418",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 193,
+      "Pool Number": "20",
+      "Original Order": "2",
+      "Artist": "Evil Adeline",
+      "Song": "Trouble",
+      "Artist_Song_Together": "Evil Adeline - \"Trouble\"",
+      "Rand Number": "0.6842363169",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 194,
+      "Pool Number": "20",
+      "Original Order": "107",
+      "Artist": "Future",
+      "Song": "California Girls",
+      "Artist_Song_Together": "Future - \"California Girls\"",
+      "Rand Number": "0.6856294817",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 195,
+      "Pool Number": "20",
+      "Original Order": "178",
+      "Artist": "Los Thuthanaka",
+      "Song": "Quta (capo-kullawada)",
+      "Artist_Song_Together": "Los Thuthanaka - \"Quta (capo-kullawada)\"",
+      "Rand Number": "0.6889610333",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 196,
+      "Pool Number": "20",
+      "Original Order": "11",
+      "Artist": "Me As A GIrl",
+      "Song": "I Don't Know Why I Said That",
+      "Artist_Song_Together": "Me As A GIrl - \"I Don't Know Why I Said That\"",
+      "Rand Number": "0.6899064676",
+      "Main Artist Country": "Canada 🇨🇦",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 197,
+      "Pool Number": "20",
+      "Original Order": "36",
+      "Artist": "Kibo",
+      "Song": "Woke Up in a Gundam",
+      "Artist_Song_Together": "Kibo - \"Woke Up in a Gundam\"",
+      "Rand Number": "0.6922352751",
+      "Main Artist Country": "UK 🇬🇧",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 198,
+      "Pool Number": "20",
+      "Original Order": "186",
+      "Artist": "Rico Nasty",
+      "Song": "Cupcake",
+      "Artist_Song_Together": "Rico Nasty - \"Cupcake\"",
+      "Rand Number": "0.6954617456",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 199,
+      "Pool Number": "20",
+      "Original Order": "202",
+      "Artist": "Modest Mouse",
+      "Song": "Third Side of the Moon",
+      "Artist_Song_Together": "Modest Mouse - \"Third Side of the Moon\"",
+      "Rand Number": "0.6962682714",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 200,
+      "Pool Number": "20",
+      "Original Order": "172",
+      "Artist": "Chxrry",
+      "Song": "U, Me, & My Ego",
+      "Artist_Song_Together": "Chxrry - \"U, Me, & My Ego\"",
+      "Rand Number": "0.6967478878",
+      "Main Artist Country": "Canada 🇨🇦",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    }
+  ]
+}

@@ -2,46 +2,14 @@
   "pool": 12,
   "title": "SOTY 2026 Round 1 Pool 12",
   "source_csv": "round-1.csv",
-  "tidal_playlist_url": null,
-  "tidal_playlist_id": null,
+  "tidal_playlist_url": "https://tidal.com/browse/playlist/26d65e35-664f-4264-9754-adf2d172b6a9",
+  "tidal_playlist_id": "26d65e35-664f-4264-9754-adf2d172b6a9",
   "tidal_tracks_total": 10,
-  "tidal_tracks_found": 8,
-  "tidal_missing": [
-    {
-      "row": 113,
-      "artist": "Maria BC",
-      "song": "",
-      "closest_match": "Tire iron - Maria BC"
-    },
-    {
-      "row": 119,
-      "artist": "Sylvan Esso",
-      "song": "",
-      "closest_match": "Coffee - Sylvan Esso"
-    }
-  ],
-  "tidal_replacement": {
-    "row 113": {
-      "artist": "Maria BC",
-      "song": "",
-      "link": null
-    },
-    "row 119": {
-      "artist": "Sylvan Esso",
-      "song": "",
-      "link": null
-    }
-  },
-  "tidal_last_run": "dry run",
-  "tidal_updated_at": "2026-12-08T21:15:48-06:00",
-  "spotify_playlist_url": null,
-  "spotify_playlist_id": null,
-  "spotify_tracks_total": 10,
-  "spotify_tracks_found": null,
-  "spotify_missing": [],
-  "spotify_replacement": {},
-  "spotify_last_run": null,
-  "spotify_updated_at": null,
+  "tidal_tracks_found": 10,
+  "tidal_missing": [],
+  "tidal_replacement": {},
+  "tidal_last_run": "created playlist",
+  "tidal_updated_at": "2026-12-09T01:31:00-06:00",
   "tracks": [
     {
       "row": 111,
@@ -53,6 +21,7 @@
       "Rand Number": "0.3996439561",
       "Main Artist Country": "France 🇫🇷",
       "Featured Artist Country": "",
+      "column 9": "",
       "Song Language": "English"
     },
     {
@@ -65,6 +34,7 @@
       "Rand Number": "0.4006953153",
       "Main Artist Country": "UK 🇬🇧 / Canada 🇨🇦",
       "Featured Artist Country": "",
+      "column 9": "",
       "Song Language": "English"
     },
     {
@@ -72,11 +42,12 @@
       "Pool Number": "12",
       "Original Order": "131",
       "Artist": "Maria BC",
-      "Song": "",
-      "Artist_Song_Together": "Maria BC -",
+      "Song": "Marathon",
+      "Artist_Song_Together": "Maria BC - \"Marathon\"",
       "Rand Number": "0.4017971734",
-      "Main Artist Country": "USA 🇺🇸",
+      "Main Artist Country": "USA 🇺🇲",
       "Featured Artist Country": "",
+      "column 9": "",
       "Song Language": ""
     },
     {
@@ -87,8 +58,9 @@
       "Song": "Coil",
       "Artist_Song_Together": "ear - \"Coil\"",
       "Rand Number": "0.4137098583",
-      "Main Artist Country": "USA 🇺🇸",
+      "Main Artist Country": "USA 🇺🇲",
       "Featured Artist Country": "",
+      "column 9": "",
       "Song Language": "English"
     },
     {
@@ -99,8 +71,9 @@
       "Song": "secondary",
       "Artist_Song_Together": "Lij - \"secondary\"",
       "Rand Number": "0.4148102081",
-      "Main Artist Country": "USA 🇺🇸",
+      "Main Artist Country": "USA 🇺🇲",
       "Featured Artist Country": "",
+      "column 9": "",
       "Song Language": "English"
     },
     {
@@ -113,6 +86,7 @@
       "Rand Number": "0.4153386402",
       "Main Artist Country": "UK 🇬🇧",
       "Featured Artist Country": "",
+      "column 9": "",
       "Song Language": "English"
     },
     {
@@ -125,6 +99,7 @@
       "Rand Number": "0.4187114262",
       "Main Artist Country": "Spain 🇪🇸",
       "Featured Artist Country": "Spain 🇪🇸",
+      "column 9": "",
       "Song Language": "Instrumental"
     },
     {
@@ -135,8 +110,9 @@
       "Song": "SUICIDE NOTE",
       "Artist_Song_Together": "Zukenee - \"SUICIDE NOTE\"",
       "Rand Number": "0.4197516239",
-      "Main Artist Country": "USA 🇺🇸",
+      "Main Artist Country": "USA 🇺🇲",
       "Featured Artist Country": "",
+      "column 9": "",
       "Song Language": "English"
     },
     {
@@ -144,11 +120,12 @@
       "Pool Number": "12",
       "Original Order": "155",
       "Artist": "Sylvan Esso",
-      "Song": "",
-      "Artist_Song_Together": "Sylvan Esso -",
+      "Song": "Ribbon",
+      "Artist_Song_Together": "Sylvan Esso - \"Ribbon\"",
       "Rand Number": "0.4225250992",
-      "Main Artist Country": "USA 🇺🇸",
+      "Main Artist Country": "USA 🇺🇲",
       "Featured Artist Country": "",
+      "column 9": "",
       "Song Language": "English"
     },
     {
@@ -159,8 +136,9 @@
       "Song": "Even Mountains Erode",
       "Artist_Song_Together": "Lala Lala - \"Even Mountains Erode\"",
       "Rand Number": "0.4228849389",
-      "Main Artist Country": "USA 🇺🇸",
+      "Main Artist Country": "USA 🇺🇲",
       "Featured Artist Country": "",
+      "column 9": "",
       "Song Language": "English"
     }
   ]

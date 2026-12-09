@@ -1,0 +1,159 @@
+{
+  "pool": 26,
+  "title": "SOTY 2026 Round 1 Pool 26",
+  "source_csv": "round-1.csv",
+  "tidal_playlist_url": "https://tidal.com/browse/playlist/c95e4287-7055-4d66-bb90-f30a444fb502",
+  "tidal_playlist_id": "c95e4287-7055-4d66-bb90-f30a444fb502",
+  "tidal_tracks_total": 10,
+  "tidal_tracks_found": 9,
+  "tidal_missing": [
+    {
+      "row": 252,
+      "artist": "Lammoth",
+      "song": "Poor Old Half-Starved Pony",
+      "closest_match": "Poor Old Pony - Cannon Bone"
+    }
+  ],
+  "tidal_replacement": {
+    "row 252": {
+      "artist": "Lammoth",
+      "song": "Poor Old Half-Starved Pony",
+      "link": "https://lammothofficial.bandcamp.com/track/poor-old-half-starved-pony",
+      "bandcamp_embed": "<iframe style=\"border: 0; width: 100%; height: 120px;\" src=\"https://bandcamp.com/EmbeddedPlayer/album=3533068293/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3628062672/transparent=true/\" seamless><a href=\"https://lammothofficial.bandcamp.com/album/onward\">Onward by Lammoth</a></iframe>"
+    }
+  },
+  "tidal_last_run": "created playlist",
+  "tidal_updated_at": "2026-12-09T01:31:14-06:00",
+  "tracks": [
+    {
+      "row": 251,
+      "Pool Number": "26",
+      "Original Order": "165",
+      "Artist": "Weezer ft. Wednesday",
+      "Song": "We Might As Well Be Strangers",
+      "Artist_Song_Together": "Weezer ft. Wednesday - \"We Might As Well Be Strangers\"",
+      "Rand Number": "0.8840807627",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "USA 🇺🇲",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 252,
+      "Pool Number": "26",
+      "Original Order": "53",
+      "Artist": "Lammoth",
+      "Song": "Poor Old Half-Starved Pony",
+      "Artist_Song_Together": "Lammoth - \"Poor Old Half-Starved Pony\"",
+      "Rand Number": "0.8847098292",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 253,
+      "Pool Number": "26",
+      "Original Order": "72",
+      "Artist": "A$AP Rocky ft. Bossman Dlow & Sauce Walka",
+      "Song": "STOP SNITCHING",
+      "Artist_Song_Together": "A$AP Rocky ft. Bossman Dlow & Sauce Walka - \"STOP SNITCHING\"",
+      "Rand Number": "0.891626714",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "USA 🇺🇲",
+      "column 9": "USA 🇺🇲",
+      "Song Language": "English"
+    },
+    {
+      "row": 254,
+      "Pool Number": "26",
+      "Original Order": "184",
+      "Artist": "Portraits of Tracy",
+      "Song": "Caught In A Jam",
+      "Artist_Song_Together": "Portraits of Tracy - \"Caught In A Jam\"",
+      "Rand Number": "0.8953976681",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 255,
+      "Pool Number": "26",
+      "Original Order": "275",
+      "Artist": "Lily Seabird",
+      "Song": "Election Day",
+      "Artist_Song_Together": "Lily Seabird - \"Election Day\"",
+      "Rand Number": "0.8962864955",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 256,
+      "Pool Number": "26",
+      "Original Order": "265",
+      "Artist": "Shabazz Palaces",
+      "Song": "Jheri Curl Jump",
+      "Artist_Song_Together": "Shabazz Palaces - \"Jheri Curl Jump\"",
+      "Rand Number": "0.8966754923",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 257,
+      "Pool Number": "26",
+      "Original Order": "274",
+      "Artist": "Isobel",
+      "Song": "rachel",
+      "Artist_Song_Together": "Isobel - \"rachel\"",
+      "Rand Number": "0.9017582213",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 258,
+      "Pool Number": "26",
+      "Original Order": "149",
+      "Artist": "Shovel Dance Collective",
+      "Song": "Who Killed Cock Robin / Gilbert's Jig",
+      "Artist_Song_Together": "Shovel Dance Collective - \"Who Killed Cock Robin / Gilbert's Jig\"",
+      "Rand Number": "0.9095357955",
+      "Main Artist Country": "UK 🇬🇧",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 259,
+      "Pool Number": "26",
+      "Original Order": "51",
+      "Artist": "Brennan Wedl",
+      "Song": "June Gloom",
+      "Artist_Song_Together": "Brennan Wedl - \"June Gloom\"",
+      "Rand Number": "0.9108241383",
+      "Main Artist Country": "USA 🇺🇲",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    },
+    {
+      "row": 260,
+      "Pool Number": "26",
+      "Original Order": "13",
+      "Artist": "Erika de Casier",
+      "Song": "Whispers",
+      "Artist_Song_Together": "Erika de Casier - \"Whispers\"",
+      "Rand Number": "0.9128471086",
+      "Main Artist Country": "Denmark 🇩🇰",
+      "Featured Artist Country": "",
+      "column 9": "",
+      "Song Language": "English"
+    }
+  ]
+}

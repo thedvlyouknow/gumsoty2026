@@ -1,4 +1,7 @@
 {
-  "label": "Round 1",
-  "order": 1
+  "name": "",
+  "vote_url": "",
+  "active_round": true,
+  "order": 1,
+  "note": ""
 }
