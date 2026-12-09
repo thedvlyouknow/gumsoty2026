@@ -1,5 +1,7 @@
 {
-  "label": "Round 0 (demo)",
+  "name": "Demo",
+  "vote_url": "",
+  "active_round": false,
   "order": 0,
   "note": "Fake demo round for trying the site. Not part of the bracket."
 }

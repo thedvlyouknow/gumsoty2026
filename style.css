@@ -17,10 +17,14 @@ button, nav a {
   padding: 4px 12px; border: 1px solid var(--line); border-radius: 99px;
   background: none; color: var(--dim); font: inherit; cursor: pointer;
 }
-button[aria-pressed="true"], nav a[aria-current] { background: var(--accent); border-color: var(--accent); color: #000; }
+/* Filled: the chosen service, the pool on screen, and the round open for voting. */
+#rounds a[aria-current] { border-color: var(--accent); color: var(--accent); }
+button[aria-pressed="true"], #pools a[aria-current], #rounds a.active { background: var(--accent); border-color: var(--accent); color: #000; }
 nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
 #pools a { min-width: 2.4em; padding: 4px 0; text-align: center; }
 #pools a.gap { border-color: var(--warn); }
+#vote:empty { display: none; }
+#vote a { display: inline-block; padding: 6px 16px; border-radius: 99px; background: var(--accent); color: #000; font-weight: 600; }
 
 h1 { font-size: 1.3rem; margin: 24px 0 4px; }
 iframe { display: block; width: 100%; border: 0; border-radius: 8px; margin-top: 8px; }

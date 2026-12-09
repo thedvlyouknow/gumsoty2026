@@ -29,15 +29,26 @@ const rounds = readdirSync('rounds', { withFileTypes: true })
         return { pool: numberIn(file), file: `${dir}/${file}`, gaps };
       })
       .sort((a, b) => a.pool - b.pool);
+    const title = `Round ${numberIn(slug)}`;
     return {
       slug,
-      label: info.label || `Round ${numberIn(slug)}`,
+      title,
+      name: info.name || title,
+      active: info.active_round === true,
+      vote: /^https:\/\//.test(info.vote_url) ? info.vote_url : '',
       note: info.note || '',
       order: info.order ?? numberIn(slug),
       pools,
     };
   })
   .sort((a, b) => a.order - b.order);
+
+// Format the date from the timestamp's own calendar day, so the time zone
+// of the machine running the build cannot shift it.
+if (updated) {
+  updated = new Date(updated.slice(0, 10) + 'T12:00:00Z')
+    .toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+}
 
 writeFileSync(join(out, 'manifest.json'), JSON.stringify({ updated, rounds }, null, 2) + '\n');
 console.log(`manifest.json: ${rounds.length} rounds, ${rounds.reduce((n, r) => n + r.pools.length, 0)} pools`);
