@@ -99,7 +99,7 @@ function ballot(round, entry, pool) {
   return `<p><button data-act="rank">${mine ? 'Change my ranking' : 'Rank this pool'}</button>
       ${mine ? '<span class="dim">Ranked ✓</span>' : ''}</p>
     <p class="dim">The voting form for this pool covers pools
-      ${group.map((p) => `<a href="${href(round, p)}">${p.pool}${savedOrder(round, p) ? ' ✓' : ''}</a>`).join(', ')}.</p>
+      ${group.map((p) => `<a href="${href(round, p)}">${p.pool}${savedOrder(round, p) ? '✓' : ''}</a>`).join(', ')}.</p>
     <p><button class="vote" data-act="form">Open voting form · ${done.length} of ${group.length} ranked</button></p>`;
 }
 
