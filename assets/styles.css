@@ -383,6 +383,8 @@ body[data-service="spotify"] .embed iframe { height: 384px; min-height: 352px; }
 .missing-artist { color: var(--text-dim); font-size: .84rem; }
 .missing-hint { display: block; font-size: .78rem; color: var(--text-faint); }
 .missing-links { display: flex; gap: 8px; flex-wrap: wrap; }
+/* No link or embed was given for this song, so the row just says where it isn't. */
+.not-on { font-size: .8rem; color: var(--text-faint); white-space: nowrap; }
 
 /* ---------- inline players ---------- */
 

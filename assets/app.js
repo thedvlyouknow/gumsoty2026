@@ -170,19 +170,6 @@
     return 'Listen';
   }
 
-  function searchHref(site, query) {
-    var base = site === 'bandcamp'
-      ? 'https://bandcamp.com/search?q='
-      : 'https://www.youtube.com/results?search_query=';
-    return base + encodeURIComponent(query);
-  }
-
-  function queryFor(entry) {
-    var artist = clean(entry.artist);
-    var song = clean(entry.song) || clean(entry.closest_match);
-    return [artist, song].filter(Boolean).join(' ');
-  }
-
   function linksFor(entry, replacementEntry) {
     var sources = [entry, replacementEntry];
     var links = [];
@@ -290,13 +277,6 @@
       direct.forEach(function (link) {
         side.push('<a class="track-link" href="' + esc(link.href) + '" target="_blank" rel="noopener">' + esc(link.label) + '</a>');
       });
-      if (!direct.length) {
-        var query = queryFor(match || { artist: artist, song: song });
-        if (query) {
-          side.push('<a class="track-link" href="' + esc(searchHref('youtube', query)) + '" target="_blank" rel="noopener">Search YouTube</a>');
-          side.push('<a class="track-link" href="' + esc(searchHref('bandcamp', query)) + '" target="_blank" rel="noopener">Search Bandcamp</a>');
-        }
-      }
       if (ctx.otherHasData && row !== null && !ctx.otherMissingRows.has(row) && song) {
         side.push('<span class="tag-elsewhere">On ' + esc(LABEL[ctx.otherService]) + '</span>');
       }
@@ -403,13 +383,13 @@
       var name = clean(entry.song) || clean(entry.closest_match) || 'No title in the pool data';
       var artist = clean(entry.artist);
       var links = linksFor(entry, replacement);
-      var query = queryFor(entry);
-      if (!links.length && query) {
-        links.push({ href: searchHref('bandcamp', query), label: 'Search Bandcamp' });
-        links.push({ href: searchHref('youtube', query), label: 'Search YouTube' });
-      }
       var embed = embedFor(entry, replacement);
       var label = [artist, name].filter(Boolean).join(' — ') || 'this song';
+      var fallback = links.length
+        ? links.map(function (link) {
+            return '<a class="track-link" href="' + esc(link.href) + '" target="_blank" rel="noopener">' + esc(link.label) + '</a>';
+          }).join('')
+        : (embed ? '' : '<span class="not-on">Not on ' + esc(LABEL[service]) + '</span>');
 
       return '<li class="missing-item' + (embed ? ' has-player' : '') + '">'
         + '<div class="missing-row">'
@@ -419,11 +399,7 @@
         + (clean(entry.closest_match) && clean(entry.closest_match) !== name
           ? '<span class="missing-hint">closest match: ' + esc(entry.closest_match) + '</span>' : '')
         + '</span>'
-        + '<span class="missing-links">'
-        + links.map(function (link) {
-            return '<a class="track-link" href="' + esc(link.href) + '" target="_blank" rel="noopener">' + esc(link.label) + '</a>';
-          }).join('')
-        + '</span>'
+        + '<span class="missing-links">' + fallback + '</span>'
         + '</div>'
         + (embed
           ? '<div class="missing-player missing-player--' + embed.kind + '">'
@@ -435,8 +411,8 @@
     }).join('');
 
     return '<div class="missing">'
-      + '<p>' + data.missing.length + ' song' + plural(data.missing.length, '', 's') + ' in this pool could not be matched on '
-      + esc(LABEL[service]) + '. Listen to them here instead:</p>'
+      + '<p>' + data.missing.length + ' song' + plural(data.missing.length, '', 's') + ' not on '
+      + esc(LABEL[service]) + '.</p>'
       + '<ul class="missing-list">' + items + '</ul>'
       + '</div>';
   }
