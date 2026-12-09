@@ -17,6 +17,8 @@ button, nav a {
   padding: 4px 12px; border: 1px solid var(--line); border-radius: 99px;
   background: none; color: var(--dim); font: inherit; cursor: pointer;
 }
+/* Round and pool options take the service colour; the service toggle stays grey. */
+nav a { border-color: var(--accent); color: var(--accent); }
 /* Only the current selection is filled: service, round and pool. */
 button[aria-pressed="true"], nav a[aria-current] { background: var(--accent); border-color: var(--accent); color: #000; }
 nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
