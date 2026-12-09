@@ -1,0 +1,37 @@
+{
+  "updated": "2026-12-08T21:15:48-06:00",
+  "rounds": [
+    {
+      "slug": "round-0",
+      "label": "Round 0 (demo)",
+      "note": "Fake demo round for trying the site. Not part of the bracket.",
+      "order": 0,
+      "pools": [
+        {
+          "pool": 1,
+          "file": "rounds/round-0/pool-1.json",
+          "gaps": {
+            "tidal": 2,
+            "spotify": 2
+          }
+        }
+      ]
+    },
+    {
+      "slug": "round-1",
+      "label": "Round 1",
+      "note": "",
+      "order": 1,
+      "pools": [
+        {
+          "pool": 12,
+          "file": "rounds/round-1/pool-12.json",
+          "gaps": {
+            "tidal": null,
+            "spotify": null
+          }
+        }
+      ]
+    }
+  ]
+}
