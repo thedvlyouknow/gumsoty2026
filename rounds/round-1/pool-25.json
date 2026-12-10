@@ -154,5 +154,13 @@
     "883638071",
     "806425079",
     "527350889"
-  ]
+  ],
+  "spotify_playlist_url": "https://open.spotify.com/playlist/3PwbNY6YcaGiSkpnkeHQ1b",
+  "spotify_playlist_id": "3PwbNY6YcaGiSkpnkeHQ1b",
+  "spotify_tracks_total": 10,
+  "spotify_tracks_found": 10,
+  "spotify_missing": [],
+  "spotify_replacement": {},
+  "spotify_last_run": "created playlist",
+  "spotify_updated_at": "2026-12-09T18:43:04-06:00"
 }

@@ -154,5 +154,13 @@
     "791750694",
     "48378544",
     "52326329"
-  ]
+  ],
+  "spotify_playlist_url": "https://open.spotify.com/playlist/212oZdKW2NGqJA14zICBB2",
+  "spotify_playlist_id": "212oZdKW2NGqJA14zICBB2",
+  "spotify_tracks_total": 10,
+  "spotify_tracks_found": 10,
+  "spotify_missing": [],
+  "spotify_replacement": {},
+  "spotify_last_run": "created playlist",
+  "spotify_updated_at": "2026-12-09T18:42:56-06:00"
 }

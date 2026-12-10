@@ -167,5 +167,26 @@
     "1695738364",
     "144689490",
     "702864088"
-  ]
+  ],
+  "spotify_playlist_url": "https://open.spotify.com/playlist/2Nv3YJGgTHXZ1G6BQqFsv5",
+  "spotify_playlist_id": "2Nv3YJGgTHXZ1G6BQqFsv5",
+  "spotify_tracks_total": 10,
+  "spotify_tracks_found": 9,
+  "spotify_missing": [
+    {
+      "row": 134,
+      "artist": "Panda Bear & Sonic Boom",
+      "song": "Like a moth to a flame",
+      "closest_match": "Pyretta Blaze - Type O Negative"
+    }
+  ],
+  "spotify_replacement": {
+    "row 134": {
+      "artist": "Panda Bear & Sonic Boom",
+      "song": "Like a moth to a flame",
+      "link": "https://www.youtube.com/watch?v=uqUB42zCcuM&t=2037s"
+    }
+  },
+  "spotify_last_run": "created playlist",
+  "spotify_updated_at": "2026-12-09T18:42:59-06:00"
 }

@@ -124,7 +124,7 @@
       "Song": "Sorry Anyway",
       "Artist_Song_Together": "Rosa Walton - \"Sorry Anyway\"",
       "Rand Number": "0.05126361887",
-      "Main Artist Country": "",
+      "Main Artist Country": "UK 🇬🇧",
       "Featured Artist Country": "",
       "column 9": "",
       "Song Language": "English"
@@ -154,5 +154,13 @@
     "1663756630",
     "1481383618",
     "1160995996"
-  ]
+  ],
+  "spotify_playlist_url": "https://open.spotify.com/playlist/1upeYsl4vtGwb5SSwFqySB",
+  "spotify_playlist_id": "1upeYsl4vtGwb5SSwFqySB",
+  "spotify_tracks_total": 10,
+  "spotify_tracks_found": 10,
+  "spotify_missing": [],
+  "spotify_replacement": {},
+  "spotify_last_run": "created playlist",
+  "spotify_updated_at": "2026-12-09T18:42:55-06:00"
 }
