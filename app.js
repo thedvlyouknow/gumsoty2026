@@ -176,7 +176,7 @@ async function renderResults(round) {
   box.innerHTML = '';
   if (!want) return;
   try {
-    const songs = await getJSON(round.results);
+    const { songs = [] } = await getJSON(round.results);
     if (box.dataset.round === want) box.innerHTML = resultsHTML(songs);
   } catch (err) {
     box.innerHTML = `<p class="dim">Could not load the results (${esc(err.message)}).</p>`;
