@@ -1,4 +1,4 @@
-:root { --accent: #00c8ff; --dim: #8b95a3; --line: #262b33; --warn: #f0a63c; color-scheme: dark; }
+:root { --accent: #00c8ff; --dim: #8b95a3; --line: #262b33; --warn: #f0a63c; --solo: #c792ea; color-scheme: dark; }
 [data-service="spotify"] { --accent: #1ed760; }
 
 body {
@@ -9,6 +9,7 @@ a { color: var(--accent); text-decoration: none; }
 .dim { color: var(--dim); }
 .missing { color: var(--warn); }
 .done { color: var(--accent); }
+.solo { color: var(--solo); }
 
 header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding: 16px 0; }
 .brand { color: inherit; font-size: 1.3rem; font-weight: 700; }
@@ -43,4 +44,12 @@ iframe { display: block; width: 100%; border: 0; border-radius: 8px; margin-top:
 ol { padding-left: 2em; }
 li { padding: 8px 0; border-bottom: 1px solid var(--line); }
 li.gap::marker { color: var(--warn); }
+/* Round results: folded sections above the pools. */
+details { margin-bottom: 10px; }
+summary { color: var(--accent); cursor: pointer; }
+.results { padding: 0; list-style: none; }
+.results li { padding: 4px 0; }
+.tag { display: inline-block; min-width: 5.5em; color: var(--dim); }
+td, th { padding: 2px 16px 2px 0; text-align: left; }
+td + td, th + th { text-align: right; }
 .pager { display: flex; justify-content: space-between; }

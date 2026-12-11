@@ -37,6 +37,7 @@ const rounds = readdirSync('rounds', { withFileTypes: true })
       active: info.active_round === true,
       note: info.note || '',
       order: info.order ?? numberIn(slug),
+      results: existsSync(join(dir, 'round_results.json')) ? `${dir}/round_results.json` : '',
       pools,
     };
   })

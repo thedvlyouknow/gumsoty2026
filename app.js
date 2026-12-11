@@ -126,6 +126,63 @@ async function openForm(round, entry) {
   if (win) { win.opener = null; win.location = url.href; } else location.href = url.href;
 }
 
+/* --- round results ---
+   A finished round shows its round_results.json above the pools, folded away:
+   the final ranking, then song counts per country and language at the round's
+   start and end. Only an eliminated song lowers a count. */
+
+const parts = (v) => String(v || '').split('/').map((x) => x.trim()).filter(Boolean);
+
+function tally(songs, field) {
+  const counts = new Map();
+  for (const s of songs) {
+    for (const k of new Set(parts(s[field]).length ? parts(s[field]) : ['Unknown'])) {
+      const c = counts.get(k) || [0, 0];
+      c[0]++;
+      if (!s.eliminated) c[1]++;
+      counts.set(k, c);
+    }
+  }
+  return '<table><tr><th></th><th>Start</th><th>End</th></tr>'
+    + [...counts].sort((a, b) => b[1][0] - a[1][0] || b[1][1] - a[1][1] || a[0].localeCompare(b[0]))
+      .map(([k, [start, end]]) => `<tr><td>${esc(k)}</td><td>${start}</td><td${end < start ? ' class="missing"' : ''}>${end}</td></tr>`)
+      .join('') + '</table>';
+}
+
+function resultsHTML(songs) {
+  const byArtist = (a, b) => a.artist.localeCompare(b.artist, undefined, { sensitivity: 'base' });
+  const left = songs.filter((s) => !s.eliminated);
+  const list = [
+    ...left.filter((s) => s.advancing_as === 'winner').sort(byArtist).map((s) => ['Winner', s]),
+    ...left.filter((s) => s.advancing_as === 'wildcard').sort(byArtist).map((s) => ['Wildcard', s]),
+    ...left.filter((s) => !['winner', 'wildcard'].includes(s.advancing_as)).sort(byArtist).map((s) => ['–', s]),
+    ...songs.filter((s) => s.eliminated).sort((a, b) => a.final_rank - b.final_rank).map((s) => [`#${s.final_rank}`, s]),
+  ];
+  return `<details><summary>Ranking</summary><p class="dim">Pool in brackets. <span class="solo">Solo submissions</span> in this colour.</p><ul class="results">`
+    + list.map(([tag, s]) => `<li${s.solo_submission ? ' class="solo"' : ''}><span class="tag">${tag}</span>`
+      + `<b>${esc(s.title)}</b> ${esc(s.artist)} <span class="dim">(${s.pool})</span>`
+      + (s.solo_submission && s.solo_submitter ? ` · ${esc(s.solo_submitter)}` : '') + '</li>').join('')
+    + '</ul></details>'
+    + `<details><summary>Nationality</summary>${tally(songs, 'main_artist_country')}</details>`
+    + `<details><summary>Language</summary>${tally(songs, 'language')}</details>`;
+}
+
+// Redrawn only when the round changes, so open sections stay open while moving between pools.
+async function renderResults(round) {
+  const box = $('results');
+  const want = !round.active && round.results ? round.slug : '';
+  if (box.dataset.round === want) return;
+  box.dataset.round = want;
+  box.innerHTML = '';
+  if (!want) return;
+  try {
+    const songs = await getJSON(round.results);
+    if (box.dataset.round === want) box.innerHTML = resultsHTML(songs);
+  } catch (err) {
+    box.innerHTML = `<p class="dim">Could not load the results (${esc(err.message)}).</p>`;
+  }
+}
+
 function renderPool(round, entry, pool) {
   const svc = service();
   const name = LABEL[svc];
@@ -163,6 +220,7 @@ async function render() {
   $('rounds').innerHTML = manifest.rounds
     .filter((r) => r.pools.length)
     .map((r) => `${link(r, r.pools[0], r === at.round)}${r.active ? '☆ ' : ''}${esc(r.name)}</a>`).join('');
+  if (at.round) renderResults(at.round);
 
   if (!at.pool) {
     $('pools').innerHTML = '';
